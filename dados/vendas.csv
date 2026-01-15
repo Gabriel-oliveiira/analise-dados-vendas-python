@@ -1,0 +1,13 @@
+data,produto,categoria,quantidade,valor_unitario
+2024-01-05,Notebook,Eletrônicos,2,3500
+2024-01-10,Mouse,Periféricos,5,120
+2024-01-15,Teclado,Periféricos,3,200
+2024-02-02,Notebook,Eletrônicos,1,3500
+2024-02-05,Monitor,Eletrônicos,2,1200
+2024-02-10,Mouse,Periféricos,4,120
+2024-02-15,Cadeira,Gamer,1,900
+2024-03-01,Notebook,Eletrônicos,3,3500
+2024-03-05,Teclado,Periféricos,2,200
+2024-03-12,Monitor,Eletrônicos,1,1200
+2024-03-18,Cadeira,Gamer,2,900
+2024-03-25,Mouse,Periféricos,6,120
